@@ -35,3 +35,7 @@ out/
 
 ### VS Code ###
 .vscode/
+
+
+**/application.yml
+# 민감한 정보가 들어 있어서 .gitignore에 추가하였음.
